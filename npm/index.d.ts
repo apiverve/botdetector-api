@@ -40,6 +40,8 @@ declare module '@apiverve/botdetector' {
       url:         null | string;
       reputation:  null | string;
       shouldBlock: boolean | null;
+      isAI:        boolean | null;
+      aiPurpose:   null;
   }
 
   export default class botdetectorWrapper {
