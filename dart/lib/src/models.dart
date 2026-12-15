@@ -91,6 +91,8 @@ class BotdetectorDataBot {
   String? url;
   String? reputation;
   bool? shouldBlock;
+  bool? isAI;
+  dynamic aiPurpose;
 
   BotdetectorDataBot({
     this.name,
@@ -98,6 +100,8 @@ class BotdetectorDataBot {
     this.url,
     this.reputation,
     this.shouldBlock,
+    this.isAI,
+    this.aiPurpose,
   });
 
   factory BotdetectorDataBot.fromJson(Map<String, dynamic> json) => BotdetectorDataBot(
@@ -106,6 +110,8 @@ class BotdetectorDataBot {
       url: json['url'],
       reputation: json['reputation'],
       shouldBlock: json['shouldBlock'],
+      isAI: json['isAI'],
+      aiPurpose: json['aiPurpose'],
     );
 }
 

@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_botdetector: ^1.2.7
+  apiverve_botdetector: ^1.2.8
 ```
 
 Then run:
@@ -60,7 +60,9 @@ void main() async {
       "category": "search_engine",
       "url": "http://www.google.com/bot.html",
       "reputation": "trusted",
-      "shouldBlock": false
+      "shouldBlock": false,
+      "isAI": false,
+      "aiPurpose": null
     },
     "isAutomated": true,
     "verified": true,
