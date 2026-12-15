@@ -70,6 +70,12 @@ namespace APIVerve.API.BotDetector
 
         [JsonProperty("shouldBlock")]
         public bool? ShouldBlock { get; set; }
+
+        [JsonProperty("isAI")]
+        public bool? IsAi { get; set; }
+
+        [JsonProperty("aiPurpose")]
+        public object AiPurpose { get; set; }
     }
 
     public partial class Premium
