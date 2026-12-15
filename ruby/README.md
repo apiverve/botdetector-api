@@ -83,7 +83,9 @@ client = APIVerve::Botdetector::Client.new(
       "category": "search_engine",
       "url": "http://www.google.com/bot.html",
       "reputation": "trusted",
-      "shouldBlock": false
+      "shouldBlock": false,
+      "isAI": false,
+      "aiPurpose": null
     },
     "isAutomated": true,
     "verified": true,
